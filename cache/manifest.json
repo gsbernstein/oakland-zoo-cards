@@ -74,6 +74,11 @@
     "file": "cache/images/standard--cotton-top-tamarin.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/29-of-100-Tamarin.webp"
   },
+  "standard::Gila Monster": {
+    "tier": "available",
+    "file": "cache/images/standard--gila-monster.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/30-of-100-Gila-Monster.webp"
+  },
   "standard::Yellow-Billed Stork": {
     "tier": "available",
     "file": "cache/images/standard--yellow-billed-stork.webp",
@@ -83,6 +88,11 @@
     "tier": "available",
     "file": "cache/images/standard--bald-eagle.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/32-of-100-Bald-Eagle.webp"
+  },
+  "standard::Nigerian Dwarf Goat": {
+    "tier": "available",
+    "file": "cache/images/standard--nigerian-dwarf-goat.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/33-of-100-Nigerian-Goat.webp"
   },
   "standard::Green Mantella Frog": {
     "tier": "available",
@@ -98,6 +108,11 @@
     "tier": "available",
     "file": "cache/images/standard--hamerkop.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/42-of-100-Hamerkop.webp"
+  },
+  "standard::Guira Cuckoo": {
+    "tier": "available",
+    "file": "cache/images/standard--guira-cuckoo.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/45-of-100-Guira-Cuckoo.webp"
   },
   "standard::Madagascar Hissing Cockroach": {
     "tier": "available",
@@ -128,6 +143,11 @@
     "tier": "available",
     "file": "cache/images/standard--guinea-forest-hog.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/51-of-100-Guinea-Forest-Hog.webp"
+  },
+  "standard::Egyptian Goose": {
+    "tier": "available",
+    "file": "cache/images/standard--egyptian-goose.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/52-of-100-Egyptian-Goose.webp"
   },
   "standard::Squirrel Monkey": {
     "tier": "available",
@@ -179,6 +199,16 @@
     "file": "cache/images/standard--blue-fronted-amazon.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/72-of-100-Blue-Fronted-Amazon.webp"
   },
+  "standard::Eastern Lubber Grasshopper": {
+    "tier": "available",
+    "file": "cache/images/standard--eastern-lubber-grasshopper.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/73-of-100-Eastern-Lubber.webp"
+  },
+  "standard::American Black Bear": {
+    "tier": "available",
+    "file": "cache/images/standard--american-black-bear.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/76-of-100-Black-Bear.webp"
+  },
   "standard::Dermestid Beetle": {
     "tier": "available",
     "file": "cache/images/standard--dermestid-beetle.webp",
@@ -204,6 +234,11 @@
     "file": "cache/images/standard--chinese-giant-tiger-leg-centipede.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/03/85-of-100-Chinese-Tiger-Centipede.webp"
   },
+  "standard::Red-Lored Amazon": {
+    "tier": "available",
+    "file": "cache/images/standard--red-lored-amazon.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/86-of-100-Red-Lored-Amazon.webp"
+  },
   "standard::Panamanian Golden Frog": {
     "tier": "available",
     "file": "cache/images/standard--panamanian-golden-frog.webp",
@@ -218,6 +253,11 @@
     "tier": "available",
     "file": "cache/images/standard--spotted-turtle.webp",
     "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/04/91-of-100-Spotted-Turtle.webp"
+  },
+  "standard::Blue Spiny Lizard": {
+    "tier": "available",
+    "file": "cache/images/standard--blue-spiny-lizard.webp",
+    "sourceUrl": "https://www.oaklandzoo.org/app/uploads/2026/11/94-of-100-Blue-Spiny-Lizard.webp"
   },
   "standard::LaMancha Goat": {
     "tier": "available",
